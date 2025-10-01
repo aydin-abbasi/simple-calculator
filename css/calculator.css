@@ -1,0 +1,128 @@
+#calculator-frame {
+  display: grid;
+  grid-template-areas:
+    "display display display display display"
+    "display display display display display"
+    "round ceil floor clear backspace"
+    "seven eight nine modulus power"
+    "four five six divide multiply"
+    "one two three subtract add"
+    "abs sign zero dot equal";
+  border-radius: 10px;
+  border: 1px solid hsl(0, 0%, 77%);
+  padding: 10px;
+  gap: 10px;
+  width: 280px;
+  height: auto;
+}
+
+#display { grid-area: display; }
+
+#zero { grid-area: zero; }
+#one { grid-area: one; }
+#two { grid-area: two; }
+#three { grid-area: three; }
+#four { grid-area: four; }
+#five { grid-area: five; }
+#six { grid-area: six; }
+#seven { grid-area: seven; }
+#eight { grid-area: eight; }
+#nine { grid-area: nine; }
+
+#add { grid-area: add; }
+#subtract { grid-area: subtract; }
+#multiply { grid-area: multiply; }
+#divide { grid-area: divide; }
+#power { grid-area: power; }
+#modulus { grid-area: modulus; }
+
+#abs { grid-area: abs; }
+#round { grid-area: round; }
+#ceil { grid-area: ceil; }
+#floor { grid-area: floor; }
+
+#backspace { grid-area: backspace; }
+#equal { grid-area: equal; }
+#clear { grid-area: clear; }
+#sign { grid-area: sign; }
+#dot { grid-area: dot; }
+
+#calculator-frame > input {
+  font-size: 18px;
+  border: none;
+  border-radius: inherit;
+  width: 47px;
+  aspect-ratio: 1 / 1;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+#display {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid hsl(0, 0%, 77%);
+  border-radius: inherit;
+  overflow: hidden;
+  height: 80px;
+  padding-top: 12px;
+  padding-bottom: 7px;
+  padding-left: 12px;
+}
+
+#output {
+  margin: 0;
+  font-size: 14px;
+  height: 20px;
+}
+
+#input {
+  font-size: 32px;
+  background-color: inherit;
+  border: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #calculator-frame > input:hover {
+    background-color: #d6d6d6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 8px rgba(0,0,0,0.25);
+  }
+}
+
+#calculator-frame > input:active {
+  background-color: #c2c2c2;
+  transform: translateY(1px);
+  box-shadow: 0 2px 3px #0000004d inset;
+}
+
+#equal {
+  background-color: #335be1 !important;
+  color: white !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #equal:hover {
+    background-color: #214dde !important;
+  }
+}
+
+#equal:active {
+  background-color: #1e45c8 !important;
+}
+
+#clear, #backspace {
+  background-color: #ff5b4d !important;
+  color: white !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #clear:hover, #backspace:hover {
+    background-color: #ff3f2e !important;
+  }
+}
+
+#clear:active, #backspace:active {
+  background-color: #ff2e1b !important;
+}

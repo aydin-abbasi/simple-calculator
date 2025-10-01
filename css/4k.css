@@ -1,0 +1,107 @@
+@media (min-width: 2560px) {
+  #container {
+    grid-template-rows: 90px auto 100px;
+  }
+
+  .title {
+    font-size: 35px;
+  }
+
+  #main {
+    /* flex-direction: row; */
+    /* align-items: flex-start; */
+    /* justify-content: space-around; */
+    gap: 40px;
+    padding: 40px;
+  }
+
+  #footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* justify-content: space-between; */
+    font-size: 30px;
+  }
+
+  #left-items {
+    margin-left: 40px;
+  }
+
+  #right-items {
+    margin-right: 40px;
+    font-size: 27px;
+    gap: 80px;
+  }
+  
+  .switch {
+    width: 100px;
+    height: 52px;
+  }
+
+  .switch::before {
+    width: 40px;
+    height: 40px;
+    top: 6px;
+    left: 6px;
+  }
+
+  #toggle-theme:checked + .switch::before {
+    transform: translateX(48px);
+  }
+
+  #top-items { 
+  margin-left: 40px; 
+  margin-right: 40px; 
+  } 
+
+  #bottom-items {
+    gap: 40px;
+    margin-right: 40px;
+    margin-bottom: initial;
+  }
+  
+  #info {
+    font-size: 30px;
+    /* width: 50%; */
+  }
+
+  #developer-info {
+    gap: 20px;
+  }
+
+  #developer-image, #support img {
+    width: 50px;
+  }
+
+  #calculator-frame {
+    border-radius: 20px;
+    padding: 20px;
+    gap: 20px;
+    width: 600px;
+    /* height: auto; */
+  }
+
+  #calculator-frame > input {
+    font-size: 32px;
+    width: 104px;
+  }
+
+  #display {
+    height: 200px;
+    padding-top: 30px;
+    padding-bottom: 25px;
+    padding-left: 30px; 
+  }
+
+  #output {
+    /* border: 1px solid red; */
+    font-size: 50px;
+    height: 75px;
+  }
+
+  #input {
+    /* border: 1px solid red; */
+    font-size: 90px;
+  }
+
+}

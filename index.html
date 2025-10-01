@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"></html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="manifest" href="images/site.webmanifest">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/calculator.css">
+  <link rel="stylesheet" href="css/checkbox.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/mobile-medium.css">
+  <link rel="stylesheet" href="css/mobile-large.css">
+  <link rel="stylesheet" href="css/tablet.css">
+  <link rel="stylesheet" href="css/laptop.css">
+  <link rel="stylesheet" href="css/4k.css">
+  <title>Simple Calculator</title>
+  <script src="js/main.js" defer></script>
+  <script src="js/calculate.js" defer></script>
+  <script src="js/date-and-time.js" defer></script>
+  <script src="js/developer-info.js" defer></script>
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <div id="container">
+    <div id="header">
+      <div id="left-items">
+        <h2 class="title" title="Accurate calculations, at your fingertips">Simple Calculator</h2>
+      </div>
+      <div id="right-items">
+        <p id="display-date"></p>
+        <div class="theme-toggle">
+          <input type="checkbox" id="toggle-theme" aria-label="Toggle theme" />
+          <label for="toggle-theme" class="switch" role="switch" aria-checked="false"></label>
+        </div>
+      </div>
+    </div>
+    <div id="main">
+      <div id="calculator-frame">
+        <div id="display">
+          <p id="output"></p>
+          <input id="input" type="text" placeholder="0" disabled>
+        </div>
+        <input class="number" id="zero" type="button" value="0">
+        <input class="number" id="one" type="button" value="1">
+        <input class="number" id="two" type="button" value="2">
+        <input class="number" id="three" type="button" value="3">
+        <input class="number" id="four" type="button" value="4">
+        <input class="number" id="five" type="button" value="5">
+        <input class="number" id="six" type="button" value="6">
+        <input class="number" id="seven" type="button" value="7">
+        <input class="number" id="eight" type="button" value="8">
+        <input class="number" id="nine" type="button" value="9">
+        <input class="binary" id="add" type="button" value="+">
+        <input class="binary" id="subtract" type="button" value="-">
+        <input class="binary" id="multiply" type="button" value="×">
+        <input class="binary" id="divide" type="button" value="÷">
+        <input class="binary" id="power" type="button" value="^">
+        <input class="binary" id="modulus" type="button" value="%">
+        <input class="unary" id="abs" type="button" value="|x|">
+        <input class="unary" id="round" type="button" value="≈">
+        <input class="unary" id="ceil" type="button" value="⌈x⌉">
+        <input class="unary" id="floor" type="button" value="⌊x⌋">
+        <input id="backspace" type="button" value="⌫">
+        <input id="equal" type="button" value="=">
+        <input id="clear" type="button" value="C">
+        <input id="sign" type="button" value="+/-">
+        <input id="dot" type="button" value=".">
+      </div>
+      <div id="info">
+        <hr id="hr">
+        <h3>Instructions:</h3>
+        <ul>
+          <li>Use the buttons to input numbers and operations.</li>
+          <li>The calculator supports basic arithmetic operations: addition, subtraction, multiplication, division, modulus, and exponentiation.</li>
+          <li>Unary operations include rounding, ceiling, floor, and absolute value.</li>
+          <li>Click "C" or press "C/c" to clear the current input and expression.</li>
+          <li>Click "⌫" or press "Backspace" to delete the last character in the current input.</li>
+          <li>Click "=" or press "Enter" to evaluate the expression.</li>
+        </ul>
+      </div>
+    </div>
+    <div id="footer">
+      <div id="top-items">
+        <p id="copyright">Built for learning basic HTML, CSS, and JavaScript. Free and open for all to use.</p>
+      </div>
+      <div id="bottom-items">
+        <div id="developer-info">
+          <img src="images/developer.png" alt="Developer" id="developer-image">
+          <span id="developer-text">Developer: Aydin Abbasi</span>
+        </div>
+        <a id="support" href="https://www.coffeete.ir/aydin.abbasi" target="_blank"><img src="images/coffe.png" alt="Coffe"></a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
